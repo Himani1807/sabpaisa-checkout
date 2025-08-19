@@ -1,0 +1,7 @@
+<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="4" y="4" width="32" height="32" rx="4" fill="#2E5BBA"/>
+  <path d="M12 14h16v12H12z" fill="white"/>
+  <text x="20" y="22" font-family="Arial, sans-serif" font-size="8" font-weight="bold" text-anchor="middle" fill="#2E5BBA">
+    BHIM
+  </text>
+</svg>

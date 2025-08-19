@@ -1,0 +1,13 @@
+export { default as upiIcon } from './upi.svg';
+export { default as cardIcon } from './card.svg';
+export { default as walletIcon } from './wallet.svg';
+export { default as netbankingIcon } from './netbanking.svg';
+export { default as emiIcon } from './emi.svg';
+export { default as paytmIcon } from './paytm.svg';
+export { default as phonepeIcon } from './phonepe.svg';
+export { default as googlepayIcon } from './googlepay.svg';
+export { default as airtelPaymentsIcon } from './airtel-payments.svg';
+export { default as amazonPayIcon } from './amazon-pay.svg';
+export { default as lazypayIcon } from './lazypay.svg';
+export { default as zestmoneyIcon } from './zestmoney.svg';
+export { default as simplIcon } from './simpl.svg';

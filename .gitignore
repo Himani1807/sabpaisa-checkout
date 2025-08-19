@@ -1,0 +1,18 @@
+# deps and build
+node_modules/
+dist/
+backend/node_modules/
+
+# OS/editor junk
+.DS_Store
+.vscode/
+.idea/
+
+# env and local db
+.env
+backend/.env
+backend/database.sqlite
+*.log
+
+# vercel local
+.vercel/
